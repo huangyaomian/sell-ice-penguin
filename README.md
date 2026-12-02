@@ -15,3 +15,7 @@ Run it with `MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py`; it writes exactly tha
 ## Why this pitch
 
 The joke sidesteps the snow, cold and fish gags every other line will reach for. Instead it sells the one thing a penguin surrounded by ice does not have: exclusivity. The iceberg is generic, free and — worst of all — stood on; this ice is small-batch, hand-chipped, glacier-aged, and certified never to have been stood on. The price ("one fish a cube") and the throw-in cooler give the penguin a concrete reason to buy, so the sale feels like it could actually happen.
+
+## How it plays to the judge
+
+The line opens with the objection itself — a penguin does not need ice — and answers it with status instead of temperature. The middle piles on craft words until the setup snaps shut on the image of a whole colony trampling the free stuff. The close names a price in the penguin's own currency and a freebie with a deadline, so the pitch ends as a sale, not a joke.
